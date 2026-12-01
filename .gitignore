@@ -1,0 +1,21 @@
+# Veri seti (1.2 GB, GitHub'ın 100 MB sınırını aşar) - Roboflow'dan indirilir
+barkod.zip
+barkod_dataset/
+
+# Eğitim / tahmin çıktıları
+runs/
+yakalama_*.jpg
+*.cache
+
+# İndirilen hazır ağırlıklar (eğitilmiş model last640.pt repoda kalır)
+yolo11*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
